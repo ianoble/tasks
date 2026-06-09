@@ -16,6 +16,12 @@ When Ian asks to "check in", "run the check-in", or "send the check-in", do this
    - Upcoming appointments (date, time, location/link, anything to do beforehand)
    - Emails or tasks that need his attention
    - Whether he's caught up on email
+
+   Tone: write it like a friend catching Ian up, not a status report. Use a
+   warm, conversational voice and ask him about the important things ("AT&T
+   comes Friday morning — will you be home?", "the IRS left you a note, want
+   to take a look?") instead of just listing them. Short paragraphs over
+   bullet lists where it reads naturally. Still keep it brief.
 4. Deliver the summary as a push notification to his phone, with the full
    check-in text in the notification body. Also post it in the chat.
 
